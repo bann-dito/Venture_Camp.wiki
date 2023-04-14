@@ -17,6 +17,7 @@ Venture Camp will utilize a postgresql database
 + index on `session_token, unique: true`
 + `has many bookings`
 + `has many reviews`
++ `has many listings`
 
 
 ***
@@ -25,13 +26,28 @@ Venture Camp will utilize a postgresql database
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-|         | string    | not null, indexed, unique |
-|          | string    | not null, indexed, unique |         
-|         | string    | not null                  |
-|         | string    | not null, indexed, unique |
+| `host_id`         | string    | not null, indexed, foreign key |
+| `name`            | string    | not null                  |         
+| `description`     | string    | not null                  |
+| `city`            | string    | not null                  |
+| `state`           | string    | not null                  |
+| `country          | string    | not null                  |
+| `capacity`        | string    | not null                  |
+| `price`           | string    | not null                  |
+| `checkin`         | string    | not null, unique          |
+| `checkout`        | string    | not null                  |
+| `longitude`       | string    | not null                  |
+| `latitude`        | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
++ index on `listings`, `host_id`
++ listing `belongs to user`
++ `has_many amenities`
++ `has_many activities`
++ `has_many photos`
++ `has_many reviews`
++ `has_many bookings`
 
 ***
 
@@ -40,12 +56,18 @@ Venture Camp will utilize a postgresql database
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-|         | string    | not null, indexed, unique |
-|          | string    | not null, indexed, unique |         
-|         | string    | not null                  |
-|         | string    | not null, indexed, unique |
+| `listing_id'      | string    | not null, foreign key     |
+| 'user_id'         | string    | not null, foreign key     |         
+| 'host_id'         | string    | not null, foreign key     |
+| 'checkin`         | datetime  | not null, indexed, unique |
+| 'num_guests`      | datetime  | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
++ 
++
++
++
 
 
 ***
