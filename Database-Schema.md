@@ -61,6 +61,7 @@ Venture Camp will utilize a postgresql database
 | `user_id`         | integer   | not null, foreign key     |         
 | `host_id`         | integer   | not null, foreign key     |
 | `checkin`         | datetime  | not null,                 |
+| `checkout`         | datetime  | not null,                 |
 | `num_guests`      | integer   | not null,                 |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
