@@ -26,22 +26,23 @@ Venture Camp will utilize a postgresql database
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `host_id`         | string    | not null, indexed, foreign key |
+| `host_id`         | integer   | not null, indexed, foreign key |
 | `name`            | string    | not null                  |         
 | `description`     | string    | not null                  |
 | `city`            | string    | not null                  |
 | `state`           | string    | not null                  |
-| `country          | string    | not null                  |
+| `country`         | string    | not null                  |
 | `capacity`        | string    | not null                  |
-| `price`           | string    | not null                  |
-| `checkin`         | string    | not null, unique          |
-| `checkout`        | string    | not null                  |
-| `longitude`       | string    | not null                  |
-| `latitude`        | string    | not null                  |
+| `price`           | bigint    | not null                  |
+| `checkin`         | datetime  | not null, unique          |
+| `checkout`        | datetime  | not null                  |
+| `longitude`       | integer   | not null                  |
+| `latitude`        | integer   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `listings`, `host_id`
++ index on `listings`
++ index on `host_id`
 + listing `belongs to user`
 + `has_many amenities`
 + `has_many activities`
@@ -56,18 +57,20 @@ Venture Camp will utilize a postgresql database
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `listing_id'      | string    | not null, foreign key     |
-| 'user_id'         | string    | not null, foreign key     |         
-| 'host_id'         | string    | not null, foreign key     |
-| 'checkin`         | datetime  | not null, indexed, unique |
-| 'num_guests`      | datetime  | not null, indexed, unique |
+| `listing_id`      | integer   | not null, foreign key     |
+| `user_id`         | integer   | not null, foreign key     |         
+| `host_id`         | integer   | not null, foreign key     |
+| `checkin`         | datetime  | not null,                 |
+| `num_guests`      | integer   | not null,                 |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ 
-+
-+
-+
++ index on `listing_id`
++ index on `user_id`
++ index on `host_id`
++ `belongs_to host`
++ `belongs_to user`
++ `belongs_to listing`
 
 
 ***
@@ -77,13 +80,19 @@ Venture Camp will utilize a postgresql database
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-|         | string    | not null, indexed, unique |
-|          | string    | not null, indexed, unique |         
-|         | string    | not null                  |
-|         | string    | not null, indexed, unique |
+| `user_id`         | integer   | not null, foreign key     |
+| `listing_id`      | integer   | not null, foreign key     |         
+| `title`           | string    | not null                  |
+| `body`            | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
++ index on `reviews`
++ index on `listing_id`
++ index on `listing_id`
++ `belongs_to user`
++ `belongs_to host`
++ `belongs_to listing`
 
 ***
 
@@ -91,24 +100,15 @@ Venture Camp will utilize a postgresql database
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-|         | string    | not null, indexed, unique |
-|          | string    | not null, indexed, unique |         
-|         | string    | not null                  |
-|         | string    | not null, indexed, unique |
+| `listing_id`      | integer   | not null, foreign_key     |
+| `hiking`          | string    | not null                  |         
+| `biking`          | string    | not null                  |
+| `rock_climbing`   | string    | not null                  |
+| `fishing`         | string    | not null                  |
+| `rock_climbing`   | string    | not null                  |
+| `horsebacK_riding`| string    | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-
-***
-
-
-## `Photos` 📸
-| column name       | data type | details                   |
-|:------------------|:---------:|:--------------------------|
-| `id`              | bigint    | not null, primary key     |
-|         | string    | not null, indexed, unique |
-|          | string    | not null, indexed, unique |         
-|         | string    | not null                  |
-|         | string    | not null, indexed, unique |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
++ index on `listing_id`
++ `belongs_to listing`
