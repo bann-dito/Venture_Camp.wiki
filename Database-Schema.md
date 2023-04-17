@@ -106,7 +106,6 @@ Venture Camp will utilize a postgresql database
 | `biking`          | string    | not null                  |
 | `rock_climbing`   | string    | not null                  |
 | `fishing`         | string    | not null                  |
-| `rock_climbing`   | string    | not null                  |
 | `horsebacK_riding`| string    | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
