@@ -6,6 +6,6 @@ Welcome to the VentureCamp wiki!
 
 + [Feature List](https://github.com/bann-dito/Venture_Camp/wiki/Feature-List) ⭐
 + [Database Schema](https://github.com/bann-dito/Venture_Camp/wiki/Database-Schema) 💾
-+ [Sample State]()
-+ [Frontend routes and components]()
-+ [Backend routes]()
++ [Sample State](https://github.com/bann-dito/Venture_Camp/wiki/Sample-State) 🍗
++ [Frontend routes and components]() 🚗
++ [Backend routes]() 🚗
