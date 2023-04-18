@@ -18,7 +18,7 @@ VentureCamp potential sample state
         listings: {
             1: {
                 id: 1,
-                host_id: 1,
+                hostId: 1,
                 name: 'The Batcave',
                 description: 'Cave',
                 city: 'New York',
@@ -38,7 +38,7 @@ VentureCamp potential sample state
                 description: 'Castle',
                 city: 'Juneau',
                 state: AK,
-                Country: 'United States',
+                country: 'United States',
                 capacity: 20,
                 price: '$350',
                 checkin: 6/11/23,
@@ -68,7 +68,7 @@ VentureCamp potential sample state
         reviews: {
             1: {
                 id: 1,
-                userId: 1,
+                authorId: 1,
                 listingId: 1,
                 title: 'Nights in the cave',
                 body: "It gets cold so pack warm and bring flashlights",
@@ -89,17 +89,16 @@ VentureCamp potential sample state
                 biking: true,
                 rockClimbing: true,
                 fishing: false,
-                horseback_riding: false,
+                horsebackRiding: false,
             },
             2: {
                 id: 2,
-                id: 1,
                 listingId: 1,
                 hiking: true,
                 biking: true,
                 rockClimbing: true,
                 fishing: true,
-                horseback_riding: false,
+                horsebackRiding: false,
             }
         },
         session: {
