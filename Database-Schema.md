@@ -26,7 +26,7 @@ Venture Camp will utilize a postgresql database
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `host_id`         | integer   | not null, indexed, foreign key |
+| `host_id`         | integer   | not null, indexed, |
 | `name`            | string    | not null                  |         
 | `description`     | string    | not null                  |
 | `city`            | string    | not null                  |
@@ -34,17 +34,13 @@ Venture Camp will utilize a postgresql database
 | `country`         | string    | not null                  |
 | `capacity`        | string    | not null                  |
 | `price`           | bigint    | not null                  |
-| `checkin`         | datetime  | not null, unique          |
-| `checkout`        | datetime  | not null                  |
 | `longitude`       | integer   | not null                  |
 | `latitude`        | integer   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `listings`
-+ index on `host_id`
++ index on `host_id, foreign key `
 + listing `belongs to user`
-+ `has_many amenities`
 + `has_many activities`
 + `has_many photos`
 + `has_many reviews`
@@ -60,15 +56,15 @@ Venture Camp will utilize a postgresql database
 | `listing_id`      | integer   | not null, foreign key     |
 | `user_id`         | integer   | not null, foreign key     |         
 | `host_id`         | integer   | not null, foreign key     |
-| `checkin`         | datetime  | not null,                 |
-| `checkout`         | datetime  | not null,                 |
+| `checkin`         | date      | not null,                 |
+| `checkout`        | date      | not null,                 |
 | `num_guests`      | integer   | not null,                 |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `listing_id`
-+ index on `user_id`
-+ index on `host_id`
++ index on `listing_id, foreign key `
++ index on `user_id, foreign key `
++ index on `host_id, foreign key `
 + `belongs_to host`
 + `belongs_to user`
 + `belongs_to listing`
@@ -89,8 +85,8 @@ Venture Camp will utilize a postgresql database
 | `updated_at`      | datetime  | not null                  |
 
 + index on `reviews`
-+ index on `listing_id`
-+ index on `listing_id`
++ index on `user_id, foreign_key`
++ index on `listing_id, foreign_key`
 + `belongs_to user`
 + `belongs_to host`
 + `belongs_to listing`
@@ -110,5 +106,5 @@ Venture Camp will utilize a postgresql database
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `listing_id`
++ index on `listing_id, foreign_key `
 + `belongs_to listing`
