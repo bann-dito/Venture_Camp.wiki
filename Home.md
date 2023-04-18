@@ -8,4 +8,4 @@ Welcome to the VentureCamp wiki!
 + [Database Schema](https://github.com/bann-dito/Venture_Camp/wiki/Database-Schema) 💾
 + [Sample State](https://github.com/bann-dito/Venture_Camp/wiki/Sample-State) 🍗
 + [Frontend routes and components](https://github.com/bann-dito/Venture_Camp/wiki/Front-end-routes-and-components) 🚗
-+ [Backend routes](https://github.com/bann-dito/Venture_Camp/wiki/Backend-Routes) 🚗
++ [Backend routes](https://github.com/bann-dito/Venture_Camp/wiki/Backend-Routes) 🔙
