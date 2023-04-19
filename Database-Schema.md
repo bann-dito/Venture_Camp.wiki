@@ -98,11 +98,11 @@ Venture Camp will utilize a postgresql database
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
 | `listing_id`      | integer   | not null, foreign_key     |
-| `hiking`          | Boolean   | not null                  |         
-| `biking`          | Boolean   | not null                  |
-| `rock_climbing`   | Boolean   | not null                  |
-| `fishing`         | Boolean   | not null                  |
-| `horsebacK_riding`| Boolean   | not null                  |
+| `hiking`          | boolean   | not null                  |         
+| `biking`          | boolean   | not null                  |
+| `rock_climbing`   | boolean   | not null                  |
+| `fishing`         | boolean   | not null                  |
+| `horsebacK_riding`| boolean   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
