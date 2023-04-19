@@ -12,17 +12,17 @@ VentureCamp, a HipCamp clone, is an online marketplace that offers users to view
  * Listings have descriptions, images and activities
  * Listings can be viewed with or without an account
  * Listings show a map of the location
-### 4. Bookings (2 days)
- * Logged-in users can book listing
- * Logged-in users can view their bookings
- * Logged-in users can modify their bookings
- * Logged-in users can cancel their bookings
-### 5. Listing Search (2 days)
- * Search is done by city name
- * Listing search can be done with or without an account
-### 6. Reviews (2 days)
+### 4. Reviews (2 days)
  * Only logged-in users can leave reviews
  * Reviews can be updated and deleted by the user
  * Reviews can be seen by users with or without an account
  * Only logged-in users can leave a rating
+### 5. Bookings (2 days)
+ * Logged-in users can book listing
+ * Logged-in users can view their bookings
+ * Logged-in users can modify their bookings
+ * Logged-in users can cancel their bookings
+### 6. Listing Search (2 days)
+ * Search is done by city name
+ * Listing search can be done with or without an account
 ### 7. Production README (0.5 - 0.75 day)
