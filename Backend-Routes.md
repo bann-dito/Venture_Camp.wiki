@@ -10,15 +10,13 @@
 * `POST /api/users/` - Sign Up
 
 ### `Session`
+* `GET api/session/` - Restore Session
 * `POST /api/session/` - Login
 * `DELETE /api/sessoin/` - Logout
 
 ### `Listings`
 * `GET /api/listings` - Returns index of all listings and details
 * `GET /api/listings/:id` - Returns the specific listing details by ID
-* `POST /api/listings` - Create a listing 
-* `PATCH /api/listings/:id` - Updates the specific listing details by ID
-* `DELETE /api/listings/:id` - Deletes the specific listing and its details by ID
 
 ### `Bookings`
 * `GET /api/listings/:listings_id/bookings/:id` - Returns details of the bookings for the listing of that ID
