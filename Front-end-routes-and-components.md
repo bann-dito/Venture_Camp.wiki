@@ -2,11 +2,7 @@
 
 + `/`
   + `Splash`
-+ `/login`
-  + `SessionForm`
-+ `/signup`
-  + `SessionForm`
-+ `/users/:userId`
++ `/users/account`
   + `ProfileComponent`
   + `BookingsShow`
 + `/listings`
