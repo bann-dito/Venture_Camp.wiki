@@ -32,10 +32,10 @@ Venture Camp will utilize a postgresql database
 | `city`            | string    | not null                  |
 | `state`           | string    | not null                  |
 | `country`         | string    | not null                  |
-| `capacity`        | string    | not null                  |
-| `price`           | bigint    | not null                  |
-| `longitude`       | integer   | not null                  |
-| `latitude`        | integer   | not null                  |
+| `capacity`        | integer   | not null                  |
+| `price`           | float     | not null                  |
+| `longitude`       | float     | not null                  |
+| `latitude`        | float     | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
