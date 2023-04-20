@@ -33,6 +33,16 @@ Venture Camp will utilize a postgresql database
 | `state`           | string    | not null                  |
 | `country`         | string    | not null                  |
 | `capacity`        | integer   | not null                  |
+| `hiking`          | boolean   | not null                  |
+| `biking`          | boolean   | not null                  |
+| `rock_climbing`   | boolean   | not null                  |
+| `fishing`         | boolean   | not null                  |
+| `horsebacK_riding`| boolean   | not null                  |
+| `wifi`            | boolean   | not null                  |
+| `pets`            | boolean   | not null                  |
+| `toilet`          | boolean   | not null                  |
+| `shower`          | boolean   | not null                  |
+| `campfire`        | boolean   | not null                  |
 | `price`           | float     | not null                  |
 | `longitude`       | float     | not null                  |
 | `latitude`        | float     | not null                  |
@@ -89,22 +99,4 @@ Venture Camp will utilize a postgresql database
 + index on `listing_id, foreign_key`
 + `belongs_to user`
 + `belongs_to host`
-+ `belongs_to listing`
-
-***
-
-## `Activities` 🏊‍♂️ - should this be its own table or should I include this data in the listing?
-| column name       | data type | details                   |
-|:------------------|:---------:|:--------------------------|
-| `id`              | bigint    | not null, primary key     |
-| `listing_id`      | integer   | not null, foreign_key     |
-| `hiking`          | boolean   | not null                  |         
-| `biking`          | boolean   | not null                  |
-| `rock_climbing`   | boolean   | not null                  |
-| `fishing`         | boolean   | not null                  |
-| `horsebacK_riding`| boolean   | not null                  |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
-
-+ index on `listing_id, foreign_key `
 + `belongs_to listing`
