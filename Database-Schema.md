@@ -27,7 +27,7 @@ Venture Camp will utilize a postgresql database
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
 | `host_id`         | integer   | not null, indexed, |
-| `name`            | string    | not null                  |         
+| `title`            | string    | not null                  |         
 | `description`     | string    | not null                  |
 | `city`            | string    | not null                  |
 | `state`           | string    | not null                  |
