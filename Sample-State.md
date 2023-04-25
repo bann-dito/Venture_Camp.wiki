@@ -35,9 +35,7 @@ VentureCamp potential sample state
                 toilet: true,
                 shower: false,
                 campfire: false,
-                price: '$350',
-                checkin: 5/5/23,
-                checkout: 5/10/23,
+                price: '350',
                 longitude: 250,
                 latitude: 300
             },
@@ -60,9 +58,7 @@ VentureCamp potential sample state
                 toilet: true,
                 shower: false,
                 campfire: false,
-                price: '$350',
-                checkin: 6/11/23,
-                checkout: 6/20/23,
+                price: '350',
                 longitude: 250,
                 latitude: 300
             }
