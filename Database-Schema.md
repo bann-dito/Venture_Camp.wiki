@@ -87,10 +87,10 @@ Venture Camp will utilize a postgresql database
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `user_id`         | integer   | not null, foreign key     |
+| `author_id`       | integer   | not null, foreign key     |
 | `listing_id`      | integer   | not null, foreign key     |         
-| `title`           | string    | not null                  |
-| `body`            | string    | not null, indexed, unique |
+| `body`            | string    | not null                  |
+| `rating`          | integer   | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
